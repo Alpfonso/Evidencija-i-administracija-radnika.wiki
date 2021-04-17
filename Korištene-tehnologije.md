@@ -2,9 +2,9 @@
 
 Inicijalna verzija izrađena, podložno promjenama u budućnosti. Korišten SQL za izradu DB.
 
-# Izrada klasa 
+# Izrada programske podrške
 
-Izrada klasa pomoću Eclipse IDE kojega smo već koristili u sklopu kolegija UOOP.
+Za izradu programske podrške koriste se Visual Studio, Sublime Text te Eclipse IDE. 
 
 # Alati
 
@@ -18,6 +18,6 @@ Pregled baze: DB Browser (https://sqlitebrowser.org/)
 
 Dizajn baze: DBDiagram.io (https://dbdiagram.io/home)
 
-Izrada klasa: Eclipse (https://www.eclipse.org/)
+Izrada programske podrške: Visual Studio (https://visualstudio.microsoft.com/), Sublime Text (https://www.sublimetext.com/), Eclipse IDE (https://www.eclipse.org/)
 
  
