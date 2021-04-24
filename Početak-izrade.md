@@ -1,3 +1,0 @@
-# Prva faza
-
-Krenuli smo sa radom na našem sustavu tako što smo izradili klase koje smo prethodno definirali UML dijagramom. Svatko od nas dodao je varijable koje smo inicijalno smatrali važnima, no moguće su naknadne promjene kako budemo razvijali sustav. Neke klase se nasljeđuju i tako se olakšava implementacija pojedinih metoda i funkcionalnosti, a inicijalno su dodane metode koje smatramo najvažnijima te "esencijalnima" za naš sustav.
