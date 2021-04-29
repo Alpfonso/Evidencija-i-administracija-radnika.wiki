@@ -20,4 +20,6 @@ Dizajn baze: DBDiagram.io (https://dbdiagram.io/home)
 
 Izrada programske podrške: Visual Studio (https://visualstudio.microsoft.com/), Sublime Text (https://www.sublimetext.com/), Eclipse IDE (https://www.eclipse.org/)
 
+GUI: Java WindowBuilder (https://www.eclipse.org/windowbuilder/)
+
  
