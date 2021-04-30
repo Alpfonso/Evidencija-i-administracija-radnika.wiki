@@ -1,1 +1,19 @@
-Što se samih zahtjeva projekta tiče ima ih podosta s obzirom na to da radimo na sustavu za evidenciju i administraciju radnika te ovisno o statusu u tvrtci potrebno je omogućiti različite mogućnosti radnicima. Jedan od osnovnih zahtjeva izrada je login-a kako bi mogli razlikovati između vlasnika tvrtke, nadređenog ili podređenog radnika i ovisno o tome tim se osobama otvaraju različite mogućnosti. 
+Pošto se radi o sustavu za evidenciju i administraciju radnika potrebni su nam alati koji omogućuju brzo, efikasno i jednostavno upravljanje zaposlenicima.   Jedan od osnovnih zahtjeva izrada je login-a kako bi mogli razlikovati između npr. vlasnika tvrtke, nadređenog, podređenog radnika itd. Ovisno o tome tim se osobama otvaraju različite mogućnosti. 
+
+# Mogućnosti vlasnika
+Potrebna nam je mogućnost dobavljanja izvješća, pregled statusa projekta i zadataka.
+
+# Mogućnosti nadređenog radnika
+Potrebna nam je mogućnost izrade projekta iz skupa zadataka te postavljanje zadatka podređenom radniku. Također moramo imati mogućnost pregleda statusa zadataka te pristup ticket system-u i chat sustavu. 
+
+# Mogućnosti podređenog radnika
+Podređenom radniku mora biti omogućeno slanje ticket-a, izvršavanje zadataka te komunikacija sa kolegama putem chat sustava.
+
+# Administracija
+Osnovna funkcija administracije je postavljanje nadređenog radnika s obzirom na kvalitete i sposobnosti te osobe, dodavanje radnika u tvrtku i pregled osobnih podataka zaposlenika. 
+
+# Human resources
+Osnovni zahtjev koji je potrebno zadovoljiti za HR je mogućnost pregleda anketa te zadavanje istih (ankete kojima se ocjenjuje zadovoljstvo zaposlenika).
+
+# Financijski sektor
+Što se financijskog sektora tiče potrebno im je omogućiti prikupljanje financijskih izvješća (prihodi i rashodi) te objavljivanje izvješća.
