@@ -10,3 +10,9 @@ Izvješća o poslovanju tvrtke (prihodi i rashodi) dostupna su financijskom sekt
 
 Svaki nadređeni korisnik pri zadavanju posla dobije ponudu najkompatibilnijeg radnika s obzirom na sličnost u odnosu na prethodno obavljene zadatke. 
 Posljednja funkcionalnost koja je dostupna našim korisnicima je chat. Razlog implementacije je što olakšava komunikaciju između suradnika, nadređenih i podređenih korisnika te korisnika koji nisu u mogućnosti komunicirati lice u lice. 
+
+# Pojednostavljeni prikaz WBS i PERT dijagrama na temelju kojih se oblikuje projekt
+
+[PERT dijagram](https://github.com/Alpfonso/Evidencija-i-administracija-radnika/blob/master/Documentation/EIAR_PERT_dijagram.jpg)
+
+[WBS dijagram](https://github.com/Alpfonso/Evidencija-i-administracija-radnika/blob/master/Documentation/EIAR_WBS_short.jpg)
