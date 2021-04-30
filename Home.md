@@ -1,6 +1,6 @@
 Evidencija i administracija radnika wiki!
 
-# Uvod
+## Uvod
 
 U sklopu kolegija Programsko Inženjerstvo odlučili smo se na izradu projekta vezanog uz administraciju i evidenciju radnika u nekoj tvrtci. Da bi se naš programski proizvod razlikovao od nekolicine postojećih proizvoda slične namjene odlučili smo dodati još neke funkcionalnosti po kojima će se naš proizvod isticati. 
 
@@ -11,7 +11,7 @@ Izvješća o poslovanju tvrtke (prihodi i rashodi) dostupna su financijskom sekt
 Svaki nadređeni korisnik pri zadavanju posla dobije ponudu najkompatibilnijeg radnika s obzirom na sličnost u odnosu na prethodno obavljene zadatke. 
 Posljednja funkcionalnost koja je dostupna našim korisnicima je chat. Razlog implementacije je što olakšava komunikaciju između suradnika, nadređenih i podređenih korisnika te korisnika koji nisu u mogućnosti komunicirati lice u lice. 
 
-# Pojednostavljeni prikaz WBS i PERT dijagrama na temelju kojih se oblikuje projekt
+## Pojednostavljeni prikaz WBS i PERT dijagrama na temelju kojih se oblikuje projekt
 
 [PERT dijagram](https://github.com/Alpfonso/Evidencija-i-administracija-radnika/blob/master/Documentation/EIAR_PERT_dijagram.jpg?raw=true)
 
