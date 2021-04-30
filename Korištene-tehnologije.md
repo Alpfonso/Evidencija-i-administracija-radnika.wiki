@@ -1,12 +1,12 @@
-# Baza podataka
+## Baza podataka
 
 Inicijalna verzija izrađena, podložno promjenama u budućnosti. Korišten SQL za izradu DB.
 
-# Izrada programske podrške
+## Izrada programske podrške
 
 Za izradu programske podrške koriste se Visual Studio, Sublime Text te Eclipse IDE. 
 
-# Alati
+## Alati
 
 WBS i PERT dijagrami u prvoj fazi izrade: draw.io (https://app.diagrams.net/)
 
