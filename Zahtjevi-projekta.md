@@ -18,4 +18,4 @@ Osnovni zahtjev koji je potrebno zadovoljiti za HR je mogućnost pregleda anketa
 # Financijski sektor
 Što se financijskog sektora tiče potrebno im je omogućiti prikupljanje financijskih izvješća (prihodi i rashodi) te objavljivanje izvješća.
 
-[//]: <> (Podložno promjena)
+[//]: <> (Podložno promjenama)
