@@ -13,6 +13,6 @@ Posljednja funkcionalnost koja je dostupna našim korisnicima je chat. Razlog im
 
 # Pojednostavljeni prikaz WBS i PERT dijagrama na temelju kojih se oblikuje projekt
 
-[PERT dijagram](https://github.com/Alpfonso/Evidencija-i-administracija-radnika/blob/master/Documentation/EIAR_PERT_dijagram.jpg)
+[PERT dijagram](https://github.com/Alpfonso/Evidencija-i-administracija-radnika/blob/master/Documentation/EIAR_PERT_dijagram.jpg?raw=true)
 
-[WBS dijagram](https://github.com/Alpfonso/Evidencija-i-administracija-radnika/blob/master/Documentation/EIAR_WBS_short.jpg)
+[WBS dijagram](https://github.com/Alpfonso/Evidencija-i-administracija-radnika/blob/master/Documentation/EIAR_WBS_short.jpg?raw=true)
