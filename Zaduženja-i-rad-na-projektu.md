@@ -1,6 +1,6 @@
 # Zaduženja
 
-Što se samih zaduženja tiče nismo definirali striktne uloge pri razvoju projekta. Neposredno nakon izrade WBS i PERT dijagrama te specifikacije zahtjeva dodali smo podosta manjih zadataka kao Issues te ih svaki član grupe odabire po želji i radi na njima. Većina zadataka ima i miljokaze stoga se oni rješavaju neko vrijeme pa tek kada zadovoljimo sve uvjete zatvara se Issue. Ukratko rečeno svaki član ima mogućnost raditi na bilo kojem aspektu projekta, a osnovna je zamisao pomagati jedni drugima i pokušati izraditi finalni programski proizvod sa što manje grešaka prilikom razvoja.
+Neposredno nakon izrade WBS i PERT dijagrama te specifikacije zahtjeva dodali smo podosta manjih zadataka kao Issues te ih svaki član grupe odabire po želji i radi na njima. Striktnih uloga u grupi nema jer svaki korisnik može sudjelovati u izradi bilo kojeg dijela projekta. Većina zadataka ima i miljokaze stoga se oni rješavaju neko vrijeme pa tek kada zadovoljimo sve uvjete zatvara se Issue. Ukratko rečeno svaki član ima mogućnost raditi na bilo kojem aspektu projekta, a osnovna je zamisao pomagati jedni drugima i pokušati izraditi finalni programski proizvod sa što manje grešaka prilikom razvoja.
 
 # Operativne procedure
 
