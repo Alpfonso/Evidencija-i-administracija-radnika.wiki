@@ -24,4 +24,5 @@ GUI: Java WindowBuilder (https://www.eclipse.org/windowbuilder/)
 
 Izrada dokumentacije: Javadoc (https://www.oracle.com/technical-resources/articles/java/javadoc-tool.html)
 
+Za parsiranje polja u JSON String radi lakšeg pohranjivanja u bazu (jer baza ne podržava polja): https://code.google.com/archive/p/json-simple/downloads
  
