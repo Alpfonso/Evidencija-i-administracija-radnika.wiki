@@ -26,5 +26,7 @@ Izrada dokumentacije: Javadoc (https://www.oracle.com/technical-resources/articl
 
 Za parsiranje polja u JSON String radi lakšeg pohranjivanja u bazu (jer baza ne podržava polja): (https://code.google.com/archive/p/json-simple/downloads)
 
-Za kreiranje GUI kalendara JCalendar: (https://toedter.com/jcalendar/)
+Za kreiranje GUI kalendara: JCalendar (https://toedter.com/jcalendar/)
+
+Za izradu testnih klasa: JUnit 4 (https://junit.org/junit4/)
  
