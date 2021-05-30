@@ -1,7 +1,10 @@
 Pošto se radi o sustavu za evidenciju i administraciju radnika potrebni su nam alati koji omogućuju brzo, efikasno i jednostavno upravljanje zaposlenicima.   Jedan od osnovnih zahtjeva izrada je login-a kako bi mogli razlikovati između npr. vlasnika tvrtke, nadređenog, podređenog radnika itd. Ovisno o tome tim se osobama otvaraju različite mogućnosti. 
 
 ## Login
-Login je implementiran putem GUI forme te se radnici logiraju u aplikaciju korištenjem OIB-a i korisničkog imena. Nakon logiranja u sustav određene im se mogućnosti oduzimaju ovisno o statusu radnika.
+Login je implementiran putem GUI forme te se radnici logiraju u aplikaciju korištenjem OIB-a i zaporke. Nakon logiranja u sustav određene im se mogućnosti oduzimaju ovisno o statusu radnika.
+
+## Chat 
+Radi se o group chat-u pomoću kojega radnici mogu međusobno komunicirati i pomagati jedni drugima u vezi projekta/zadatka na kojemu rade. Unosom ključne riječi "bye" korisnik napušta group chat i njegov se username briše iz chata.
 
 ## Mogućnosti vlasnika
 Potrebna nam je mogućnost dobavljanja izvješća, pregled statusa projekta i zadataka.
