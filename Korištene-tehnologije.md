@@ -29,4 +29,6 @@ Za parsiranje polja u JSON String radi lakšeg pohranjivanja u bazu (jer baza ne
 Za kreiranje GUI kalendara: JCalendar (https://toedter.com/jcalendar/)
 
 Za izradu testnih klasa: JUnit 4 (https://junit.org/junit4/)
+
+Za dobavljanje Code Metris: SourceMonitor (http://www.campwoodsw.com/sourcemonitor.html)
  
